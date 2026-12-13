@@ -7,6 +7,10 @@ An early-stage collection of small, dependency-free Python tools for students. T
 - **Grade calculator:** computes a weighted average out of 20 from a CSV file. It validates grades and weights.
 - **Revision planner:** ranks topics using mastery (0–5), importance (1–5), and days until an exam. It suggests up to the requested number of 45-minute study sessions, skipping fully mastered topics.
 
+## Learning resources
+
+See [Computer Science Student Resource Guide](CS_RESOURCES.md) for curated courses, textbooks, exercises and a practical 12-week study roadmap.
+
 ## Getting started
 
 Requires Python 3.9 or newer. No third-party dependencies.
